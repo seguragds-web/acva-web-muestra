@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACVA Desarrollos · Constructora en Comodoro Rivadavia</title>
+<meta name="description" content="ACVA Desarrollos SRL: obras civiles, viviendas y refacciones en Comodoro Rivadavia y la Patagonia. Calculá el costo por m² y pedí tu presupuesto.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c1f1c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ACVA Desarrollos · De la idea a la realidad">
+<meta property="og:description" content="Construimos espacios con calidad y compromiso en la Patagonia.">
+<meta property="og:image" content="img/portada.jpg">
+<link rel="icon" href="img/isotipo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"ACVA Desarrollos SRL","email":"redes.acvadesarrollos@gmail.com","areaServed":"Comodoro Rivadavia, Patagonia Argentina","address":{"@type":"PostalAddress","addressLocality":"Comodoro Rivadavia","addressRegion":"Chubut","addressCountry":"AR"},"sameAs":["https://www.instagram.com/redes.acvadesarrollos/"]}
+</script>
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="ACVA Desarrollos, inicio">
+    <img src="img/isotipo.svg" alt="" width="46" height="40">
+    <span><b>ACVA</b><small>Desarrollos SRL</small></span>
+  </a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu">
+    <a href="#obras">Obras</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#cotizador">Cotizador</a>
+    <a href="#contacto" class="btn btn-chico">Pedir presupuesto</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="portada">
+  <video class="portada-video" muted playsinline preload="none" aria-hidden="true" data-src="img/portada.mp4"></video>
+  <div class="portada-texto">
+    <p class="antetitulo">Constructora · Comodoro Rivadavia</p>
+    <h1>De la idea<br><em>a la realidad.</em></h1>
+    <p class="bajada">Obras civiles, viviendas y refacciones en la Patagonia. Planificación, compromiso y calidad en cada etapa.</p>
+    <div class="acciones">
+      <a href="#cotizador" class="btn">Calcular mi obra</a>
+      <a href="#contacto" class="btn btn-linea">Hablar con ACVA</a>
+    </div>
+  </div>
+  <p class="ilustrativa">Imagen ilustrativa</p>
+</section>
+
+<section class="franja-marca" aria-label="ACVA Desarrollos SRL">
+  <img src="img/logo-metal.jpg" alt="ACVA Desarrollos SRL" width="1000" height="756" loading="lazy">
+  <p>Construimos con visión,<br>desarrollamos con compromiso.</p>
+</section>
+
+<section id="servicios" class="seccion">
+  <p class="antetitulo">Qué hacemos</p>
+  <h2>Construimos espacios con calidad y compromiso</h2>
+  <div class="servicios">
+    <article><span>01</span><h3>Obras civiles</h3><p>Salones, locales y obras de mayor escala, con planificación y un equipo preparado.</p></article>
+    <article><span>02</span><h3>Viviendas</h3><p>Tu casa desde el proyecto hasta los últimos detalles.</p></article>
+    <article><span>03</span><h3>Refacciones</h3><p>Ampliamos y renovamos lo que ya tenés, cuidando cada etapa.</p></article>
+  </div>
+  <ol class="proceso">
+    <li><b>Idea</b><span>Escuchamos qué querés construir.</span></li>
+    <li><b>Proyecto</b><span>Planos, alcance y presupuesto.</span></li>
+    <li><b>Obra</b><span>Ejecución con seguimiento.</span></li>
+    <li><b>Entrega</b><span>Terminaciones y llave en mano.</span></li>
+  </ol>
+</section>
+
+<section id="obras" class="seccion oscura">
+  <p class="antetitulo">Portfolio</p>
+  <h2>Nuestras obras</h2>
+  <div class="filtros" role="group" aria-label="Filtrar obras">
+    <button data-filtro="todas" class="activo">Todas</button>
+    <button data-filtro="civil">Obras civiles</button>
+    <button data-filtro="vivienda">Viviendas</button>
+    <button data-filtro="refaccion">Refacciones</button>
+    <button data-filtro="terminada">Terminadas</button>
+  </div>
+  <div id="grilla-obras" class="grilla" aria-live="polite"></div>
+</section>
+
+<section id="cotizador" class="seccion">
+  <p class="antetitulo">Cotizador</p>
+  <h2>¿Cuánto cuesta construir?</h2>
+  <p class="intro">Elegí los datos de tu obra y obtené un valor estimado al instante.</p>
+  <div class="coti">
+    <form id="form-coti" onsubmit="return false">
+      <fieldset><legend>Tipo de obra</legend><div id="c-tipos" class="chips"></div></fieldset>
+      <fieldset><legend>Metros cuadrados</legend>
+        <div class="metros">
+          <input type="range" id="c-rango" aria-label="Metros cuadrados">
+          <label><input type="number" id="c-m2" inputmode="numeric" aria-label="Metros cuadrados, número"> m²</label>
+        </div>
+      </fieldset>
+      <fieldset><legend>Nivel de terminación</legend><div id="c-terminaciones" class="chips columnas"></div></fieldset>
+      <fieldset><legend>Adicionales</legend><div id="c-extras" class="chips"></div></fieldset>
+    </form>
+    <aside class="resultado" aria-live="polite">
+      <p>Inversión estimada</p>
+      <strong id="r-total">—</strong>
+      <span id="r-rango"></span>
+      <dl>
+        <div><dt>Valor por m²</dt><dd id="r-m2"></dd></div>
+        <div><dt>Superficie</dt><dd id="r-sup"></dd></div>
+      </dl>
+      <button type="button" class="btn" id="r-pedir">Quiero este presupuesto</button>
+      <small id="r-aviso"></small>
+    </aside>
+  </div>
+</section>
+
+<section id="contacto" class="seccion contacto">
+  <div>
+    <p class="antetitulo">Contacto</p>
+    <h2>Contanos tu proyecto</h2>
+    <p class="intro">Dejanos tus datos y te respondemos para coordinar una visita o una reunión.</p>
+    <ul id="datos-contacto" class="datos"></ul>
+  </div>
+  <form id="form-lead" novalidate>
+    <label>Nombre<input name="nombre" autocomplete="name" required></label>
+    <label>Teléfono / WhatsApp<input name="telefono" type="tel" autocomplete="tel" required></label>
+    <label>¿Qué querés construir?
+      <select name="tipo">
+        <option>Vivienda</option><option>Local / comercial</option><option>Salón / obra civil</option><option>Ampliación</option><option>Refacción</option><option>Otro</option>
+      </select>
+    </label>
+    <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Terreno de 300 m² en barrio…, quiero empezar en marzo"></textarea></label>
+    <input type="text" name="empresa_web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p id="lead-estimacion" class="estimacion" hidden></p>
+    <button class="btn" type="submit">Enviar consulta</button>
+    <p id="lead-estado" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <img src="img/isotipo.svg" alt="" width="60" height="52">
+  <p><b>ACVA Desarrollos SRL</b><br>Construimos con visión, desarrollamos con compromiso.</p>
+  <p id="pie-zona"></p>
+</footer>
+
+<a id="flotante" class="flotante" href="#contacto">Consultanos</a>
+<div id="consentimiento" class="consentimiento" hidden>
+  <p>Usamos cookies de medición y publicidad para saber qué anuncios funcionan.</p>
+  <button class="btn btn-chico" data-ok="1">Aceptar</button>
+  <button class="btn btn-chico btn-linea" data-ok="0">Rechazar</button>
+</div>
+<dialog id="visor"><button aria-label="Cerrar">✕</button><img alt=""><div><button data-paso="-1">‹</button><button data-paso="1">›</button></div></dialog>
+
+<script src="js/config.js"></script>
+<script src="js/obras.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
